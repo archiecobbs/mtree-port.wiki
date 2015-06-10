@@ -1,4 +1,4 @@
-The current release of **mtree-port** is version **1.0.2** and is available here:
+The current release of **mtree-port** is version **1.0.3** and is available here:
 
   * [mtree-port-1.0.3.tar.gz](https://s3.amazonaws.com/archie-public/mtree-port/mtree-port-1.0.3.tar.gz)
 
